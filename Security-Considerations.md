@@ -9,7 +9,7 @@ SysCaller provides low level access to powerful Windows NT kernel functionality.
 SysCaller is **intended solely for**:
 
 - Security research and vulnerability exploration
-- Developing defensive tools and anti-hooking techniques
+- Developing defensive tools and antihooking techniques
 - Testing system integrity and syscall behavior
 - Educational purposes focused on Windows internals
 
