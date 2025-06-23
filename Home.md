@@ -18,20 +18,6 @@ It enables **Direct Nt/Zw syscall access** across different Windows versions thr
 
 ---
 
-## Quick Links
-
-- [Getting Started](Getting-Started) – Install SysCaller and run your first syscall  
-- [Core Concepts](Core-Concepts) – Understand how Windows syscalls work  
-- [Features](Features) – Learn about stub generation, validation, and more  
-- [GUI Tool Guide](GUI-Tool-Guide) – Use the integrated GUI for ease and usability  
-- [API Reference](API-Reference) – View available syscall functions and types 
-- [Advanced Usage](Advanced-Usage) – Customize stubs, encryption, junk logic, etc
-- [Troubleshooting](Troubleshooting) – Solutions for common issues  
-- [Contributing](Contributing) – Help improve SysCaller  
-- [Security Considerations](Security-Considerations) – Read ethical use guidelines
-
----
-
 ## Project Status
 
 > **Current Version**: `1.1.0`  
